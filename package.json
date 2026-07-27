@@ -8,11 +8,12 @@
     "build": "vue-tsc -b && vite build",
     "preview": "vite preview",
     "worker:dev": "wrangler dev worker/index.ts --ip 127.0.0.1 --port 8787",
-    "worker:deploy": "wrangler deploy worker/index.ts",
+    "deploy": "npm run build && wrangler deploy",
+    "worker:deploy": "npm run build && wrangler deploy",
     "d1:migrate:local": "wrangler d1 execute notes-db --local --file=./migrations/0000_init_schema.sql --yes",
     "d1:seed:local": "wrangler d1 execute notes-db --local --file=./migrations/0001_seed.sql --yes",
-    "d1:migrate:prod": "wrangler d1 execute notes-db --remote --file=./migrations/0000_init_schema.sql",
-    "d1:seed:prod": "wrangler d1 execute notes-db --remote --file=./migrations/0001_seed.sql"
+    "d1:migrate:prod": "wrangler d1 execute notes-db --remote --file=./migrations/0000_init_schema.sql --yes",
+    "d1:seed:prod": "wrangler d1 execute notes-db --remote --file=./migrations/0001_seed.sql --yes"
   },
   "dependencies": {
     "hono": "^4.7.0",
