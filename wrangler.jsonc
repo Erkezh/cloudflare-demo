@@ -10,7 +10,7 @@
     {
       "binding": "DB",
       "database_name": "notes-db",
-      "database_id": "xxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+      "database_id": "66685aa6-af0a-4e09-9448-5370d915da02"
     }
   ],
   "r2_buckets": [
