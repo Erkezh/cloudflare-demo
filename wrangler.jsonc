@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "cloudflare-notes-backend",
+  "name": "cloudflare-demo",
   "main": "worker/index.ts",
   "compatibility_date": "2025-02-04",
   "compatibility_flags": [
